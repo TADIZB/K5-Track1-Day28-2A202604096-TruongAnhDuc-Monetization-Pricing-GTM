@@ -1,28 +1,26 @@
-# MONETIZATION ONE-PAGER · <!-- Tên sản phẩm --> · <!-- ngày, dd/mm/yyyy -->
+# MONETIZATION ONE-PAGER · Trợ lý tư vấn ngoài giờ · 15/12/2026
 
-<!-- Một trang, in vừa một mặt giấy (khoảng 450 chữ). Mọi số khớp 3-cost-price.xlsx. Giữ nguyên 4 tiêu đề và các nhãn trước dấu ":" hoặc "?" để script đối chiếu. Cách làm: docs/08. -->
-
-**Một câu:** <!-- câu định vị đã chọn ở Trạm 1 -->
+**Một câu:** Trợ lý trực tin nhắn ngoài giờ, trả lời câu hỏi khóa học và đặt lịch học thử; ca khó chuyển cho tư vấn viên trung tâm.
 
 ## 1 · Ai trả tiền
 
-- Túi tiền: <!-- --> · Người duyệt chi: <!-- --> · Bị so với: <!-- -->
-- Phạm vi: nhận <!-- … --> / để người: <!-- … -->
+- Túi tiền: nhân sự/vận hành ca tối · Người duyệt chi: giám đốc hoặc chủ trung tâm · Bị so với: hai tư vấn viên, 18.000.000đ/tháng.
+- Phạm vi: nhận trả lời câu thường gặp và ghi lịch học thử / để người: tư vấn riêng, khiếu nại và ca thiếu dữ kiện.
 
 ## 2 · Trả theo cái gì
 
-- Value metric: <!-- --> · Vì sao: <!-- attribution …, autonomy …, thói quen thị trường … -->
-- Chi phí mỗi job: <!-- --> · Sàn: <!-- --> · Trần: <!-- --> · Giá bán: <!-- --> · Biên lãi gộp: <!-- … % -->
-- Ngưỡng sống còn: <!-- containment ≥ … % --> · Eval hiện tại: <!-- … % -->
+- Value metric: 5.500đ cho một hội thoại tư vấn hoàn thành · Vì sao: attribution/autonomy ở mức trung bình theo giả định; chưa có eval trong repo, nên thu theo đơn vị log được thay vì đăng ký khóa học.
+- Chi phí mỗi job: 1.633đ · Sàn: 4.899đ · Trần: 6.000đ · Giá bán: 5.500đ · Biên lãi gộp: 70,3%.
+- Ngưỡng sống còn: containment ≥ 52,0% · Eval hiện tại: 70% (giả định đề A, cần đo pilot).
 
 ## 3 · Gặp khách ở đâu
 
-- Pain moment: <!-- [giờ] + [đang làm gì] + [ở đâu] --> → Điểm nhúng: <!-- -->
-- Kênh 90 ngày: <!-- --> · Ngân sách CAC: <!-- --> · Chi phí thật: <!-- --> · Gấp: <!-- … lần -->
-- Tháng 1: <!-- --> · Tháng 2–3: <!-- --> · Tháng 4+: <!-- -->
+- Pain moment: 21–23h, phụ huynh hỏi học phí/lịch học · ở Zalo OA hoặc fanpage → Điểm nhúng: luồng chat của trung tâm, ca khó vào hộp thư tư vấn viên.
+- Kênh 90 ngày: Sales-led · Ngân sách CAC: 97.444.944đ · Chi phí thật: 25.000.000đ · Gấp: 3,9 lần.
+- Tháng 1: 2 pilot, rà 200 hội thoại · Tháng 2–3: 6 trung tâm trả phí, containment ≥70% · Tháng 4+: chỉ mở phân khúc mới sau 5 khách duy trì 2 tháng và biên gộp ≥60%.
 
 ## 4 · Vì sao họ tin
 
-- Bịa? <!-- --> · Dữ liệu? <!-- --> · Nếu ngừng hoạt động? <!-- -->
-- Bằng chứng đã có: <!-- --> · Còn thiếu (deadline): <!-- -->
-- Báo cáo tháng cho người giữ tiền: <!-- 3–4 con số -->
+- Bịa? Không đảm bảo không sai; trả lời theo bảng trung tâm duyệt, ca ngoài nguồn chuyển người và có nút dừng · Dữ liệu? Chưa xác nhận điều khoản nhà cung cấp; chốt lưu giữ/huấn luyện trước pilot · Nếu ngừng hoạt động? Thiết kế xuất CSV/JSON và bàn giao bản sao cho trung tâm, cần ghi thành điều khoản.
+- Bằng chứng đã có: mô hình chi phí giả định và định nghĩa eval · Còn thiếu (deadline): eval, trách nhiệm, rollback, dashboard và điều khoản dữ liệu; Trương Anh Đức, 30/12/2026.
+- Báo cáo tháng cho người giữ tiền: 3.000 hội thoại; mục tiêu 2.100 tự xử lý; 180 lịch học thử; 324.000.000đ giá trị khóa học giả định, chưa quy kết nhân quả.

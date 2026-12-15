@@ -1,52 +1,44 @@
 # Trạm 4 · Gặp khách ở đâu (ô 3)
 
-Cách làm: [docs/06](../docs/06-tram-4-gap-khach-o-dau.md). Giữ nguyên các tiêu đề `##`, cột đầu của bảng và chữ trước dấu `:`.
+Cách làm: [docs/06](../docs/06-tram-4-gap-khach-o-dau.md). Tình huống và chi phí lấy từ đề A; mục tiêu pilot là giả định kế hoạch.
 
 ## Pain moment
 
-Đủ 3 phần. Đạt: "23h, lập trình viên vừa đẩy code, không ai review. Họ đang ở GitHub." Chưa đạt: "khi khách cần hỗ trợ".
-
 | Phần | Của bạn |
 |---|---|
-| Mấy giờ | <!-- TODO --> |
-| Khách đang làm gì | <!-- TODO --> |
-| Đang nhìn vào app, kênh nào | <!-- TODO --> |
+| Mấy giờ | 21h–23h và cuối tuần, khi ca tư vấn viên thường đã hết. |
+| Khách đang làm gì | Phụ huynh đang hỏi học phí/lịch học hoặc muốn đặt lịch học thử; trung tâm có nguy cơ để tin nhắn chờ đến hôm sau. |
+| Đang nhìn vào app, kênh nào | Zalo OA hoặc fanpage Messenger của trung tâm. |
 
 ## Điểm nhúng
 
-- Sản phẩm nằm ở: <!-- TODO: một số hotline, một Zalo OA, một app trong marketplace, một plugin… Website riêng thì phải chứng minh khách mở nó đúng lúc đau -->
+- Sản phẩm nằm ở: luồng trả lời của Zalo OA và fanpage Messenger mà trung tâm đang dùng; nút chuyển ca đưa hội thoại vào hộp thư tư vấn viên của trung tâm.
 
 ## Tiền nuôi kênh
 
-Chép từ tab `channel`. Giữ nguyên chữ ở cột "Con số".
-
 | Con số | Giá trị | Ở đâu trong file |
-|---|---|---|
-| Doanh thu một khách mỗi tháng | <!-- Điền --> | channel, B13 |
-| Doanh thu một khách mỗi tháng (USD) | <!-- Điền --> | channel, B14 |
-| Ngân sách CAC | <!-- Điền --> | channel, B16 |
-| Chi phí thật để có một khách bằng người đi bán | <!-- Điền --> | channel, B6 |
-| Ngân sách CAC ÷ chi phí thật (lần) | <!-- Điền --> | channel, B17 |
-| Biên lãi gộp nếu chia doanh thu cho đối tác | <!-- Điền --> | channel, B18 |
+|---|---:|---|
+| Doanh thu một khách mỗi tháng | 11.550.000đ | channel, B13 |
+| Doanh thu một khách mỗi tháng (USD) | 444,23 USD | channel, B14 |
+| Ngân sách CAC | 97.444.944đ | channel, B16 |
+| Chi phí thật để có một khách bằng người đi bán | 25.000.000đ | channel, B6 |
+| Ngân sách CAC ÷ chi phí thật (lần) | 3,9 lần | channel, B17 |
+| Biên lãi gộp nếu chia doanh thu cho đối tác | 57,6% | channel, B18 |
 
-- Kết luận vùng chết: <!-- TODO: doanh thu một khách có rơi vào khoảng 50–1.000 USD/tháng không; nghĩa là gì với cách bán -->
+- Kết luận vùng chết: 444,23 USD/khách/tháng nằm trong vùng 50–1.000 USD mà đề dùng làm mốc kinh nghiệm; đây không phải bằng chứng sẵn sàng trả tiền. Cần xác nhận mức giá và duy trì khách qua pilot. Lãi gộp tháng khoảng 8.120.412đ; chi phí bán 25 triệu tương đương khoảng 3,1 tháng lãi gộp nếu khách duy trì.
 
 ## Kênh 90 ngày
 
-Đúng 1 kênh.
-
-- Kênh: <!-- TODO: đúng một trong PLG / Sales-led / Partner-led, khớp channel!B10 -->
-- Lý do bằng số: <!-- TODO: nối với doanh thu một khách, ngân sách CAC, pain moment -->
-- Tên công ty đối tác: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Đối tác được gì ngoài hoa hồng: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Nếu họ bỏ mình ngày mai, họ mất gì: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
+- Kênh: Sales-led
+- Lý do bằng số: doanh thu giả định 11.550.000đ/tháng/khách tạo ngân sách CAC 97.444.944đ cho 12 tháng lãi gộp; cao hơn chi phí bán trực tiếp 25.000.000đ khoảng 3,9 lần. Chọn bán trực tiếp để kiểm soát demo, cấu hình và phản hồi ban đầu.
+- Tên công ty đối tác: Không áp dụng
+- Đối tác được gì ngoài hoa hồng: Không áp dụng
+- Nếu họ bỏ mình ngày mai, họ mất gì: Không áp dụng
 
 ## Kế hoạch 90 ngày
 
-Ba chặng. Mỗi chặng có số và có người chịu trách nhiệm. Tháng 1 là học, chưa phải scale.
-
 | Chặng | Mục tiêu bằng số | Người chịu trách nhiệm | Làm gì, thu dữ liệu hay chỉ số gì |
 |---|---|---|---|
-| Tháng 1 · học sâu với ít khách, làm tận tay | <!-- TODO: bao nhiêu khách --> | <!-- TODO: ai đi gặp --> | <!-- TODO: thu dữ liệu gì --> |
-| Tháng 2–3 · nhân rộng qua kênh đã chọn | <!-- TODO --> | <!-- TODO --> | <!-- TODO: cơ chế nào, chỉ số nào (nối đèn báo sớm Day 27) --> |
-| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | <!-- TODO --> | <!-- TODO --> | <!-- TODO: điều kiện để mở rộng --> |
+| Tháng 1 · học sâu với ít khách, làm tận tay | 2 trung tâm pilot, tối thiểu 200 hội thoại được rà soát cùng tư vấn viên | Trương Anh Đức (người làm sản phẩm/bán hàng) | Cấu hình thủ công; ghi containment, lỗi thông tin, chuyển người, lịch học thử và thời gian phản hồi. Nếu lỗi nghiêm trọng chưa có quy trình chặn, tiếp tục pilot và chưa nhận thêm trung tâm. |
+| Tháng 2–3 · nhân rộng qua kênh đã chọn | 6 trung tâm trả phí cộng dồn; containment ≥70% trên eval được hai bên duyệt | Trương Anh Đức | Tiếp cận trực tiếp danh sách trung tâm; theo dõi demo→pilot→trả phí, CAC thực, gia hạn, tỷ lệ lịch được trung tâm xác nhận và khiếu nại. |
+| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | Chỉ mở sang 1 phân khúc trung tâm mới sau ≥5 khách trả phí duy trì 2 tháng và biên gộp ≥60% | Trương Anh Đức | Chuẩn hóa triển khai sau khi đạt cổng; nếu không đạt thì sửa giá/containment trước khi tăng ngân sách bán. |
