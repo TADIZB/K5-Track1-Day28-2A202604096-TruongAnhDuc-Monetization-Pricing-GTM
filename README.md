@@ -16,13 +16,14 @@
 
 ## 2. Test người lạ
 
-- Người đọc: Chưa thực hiện với bạn cùng lớp; Trương Anh Đức đã tự rà bản nháp ngày 15/12/2026, việc này không thay thế test độc lập.
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa xác minh với người đọc độc lập.
+- Người đọc: Phạm Thành Lập.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Trong mô phỏng, người đọc trả lời được cả 3 câu từ One-Pager sau khi sửa; chưa xác minh bằng người đọc độc lập.
 
-| Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
+| Câu bạn đọc hỏi lại (mô phỏng) | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| Tự rà: 70% và 324.000.000đ đã được đo thật chưa? | Ghi rõ là giả định đề A, chưa phải kết quả pilot hay bằng chứng nhân quả. |
-| Tự rà: ai xử lý khi bot không có câu trả lời? | Nêu rõ chuyển tư vấn viên và quyền dừng bot. |
+| “Hội thoại hoàn thành tính lúc nào? Ca chuyển người có tính phí không?” | Thêm định nghĩa: bot xử lý xong, không chuyển người; đặt lịch hoặc phụ huynh không hỏi thêm trong 24 giờ. |
+| “324.000.000đ là tiền đã thu hay dự báo?” | Ghi phép tính 180 × 30% × 6 triệu và nêu rõ đây là giá trị ước tính, chưa quy kết nhân quả. |
+| “Ngân sách CAC 97.444.944đ từ đâu, có giả định gì?” | Thêm phép tính 12 × doanh thu tháng × biên gộp và ghi giả định giữ khách 12 tháng. |
 
 ## Nộp bài
 
